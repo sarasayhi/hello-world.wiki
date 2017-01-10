@@ -7,6 +7,7 @@
 - node.js
 - bootstrap
 - 学好英文，不做文盲，可以看看这个世界
+- 爬虫 数据分析
 
 # 前端
 - Bootsrap
