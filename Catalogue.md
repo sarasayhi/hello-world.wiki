@@ -8,6 +8,27 @@
 - bootstrap
 - 学好英文，不做文盲，可以看看这个世界
 
+# 前端
+- Bootsrap
+- Angular.js 
+- Vue.js
+- Ember
+- Aurelia 
+- React
+- SASS
+- LESS
+
+# 安卓 ios
+
+# 框架：
+- Express Koa（Node.js） Next Nodal Play Spark Docker 
+
+# 工具
+- Node.js 包管理器：Yarn
+- 开源代码编辑器：Visual Studio Code & Atom
+- git gitLab bitbuckeet github gitbook 
+- Ansible & Docker
+
 # 编程语言 
 - Python
 - PHP
@@ -23,25 +44,6 @@
 - Elixir
 - Haskell
 - Clojure
-
-# 前端
-- Bootsrap
-- Angular.js 
-- Vue.js
-- Ember
-- Aurelia 
-- React
-- SASS
-- LESS
-
-# 框架：
-- Express Koa（Node.js） Next Nodal Play Spark Docker 
-
-# 工具
-- Node.js 包管理器：Yarn
-- 开源代码编辑器：Visual Studio Code & Atom
-- git gitLab bitbuckeet github gitbook 
-- Ansible & Docker
 
 # 数据库
 - PostgreSQL
