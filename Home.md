@@ -3,6 +3,7 @@ https://jingyan.baidu.com/article/e73e26c081165d24adb6a727.html
 
 怎样配置eclipse中忽略某些不必要提交的文件
 http://jingyan.baidu.com/article/455a9950b448b0a1662778cc.html
+http://blog.csdn.net/hemingwang0902/article/details/6904205
 
 centOS7忘记密码
 http://blog.csdn.net/liuyanlinglanq/article/details/46580673
