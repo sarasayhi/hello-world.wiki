@@ -1,2 +1,8 @@
 postgresql数据库基本操作 linux版
 https://jingyan.baidu.com/article/e73e26c081165d24adb6a727.html 
+
+怎样配置eclipse中忽略某些不必要提交的文件
+http://jingyan.baidu.com/article/455a9950b448b0a1662778cc.html
+
+centOS7忘记密码
+http://blog.csdn.net/liuyanlinglanq/article/details/46580673
