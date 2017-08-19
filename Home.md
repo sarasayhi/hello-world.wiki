@@ -1,3 +1,11 @@
+<!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-enforcer-plugin -->
+<dependency>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-enforcer-plugin</artifactId>
+    <version>3.0.0-M1</version>
+</dependency>
+
+
 postgresql数据库基本操作 linux版
 https://jingyan.baidu.com/article/e73e26c081165d24adb6a727.html 
 
