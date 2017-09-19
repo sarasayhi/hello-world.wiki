@@ -20,3 +20,19 @@ http://blog.csdn.net/liuyanlinglanq/article/details/46580673
 http://blog.jobbole.com/88984/
 
 http://blog.csdn.net/sanluo11/article/details/54599693
+
+
+{
+	"module": "resource",
+	"operation": "add",
+	"target": "user",
+	"data":{
+    	"zoneId": 0,
+    	"name": "",
+    	"port": 0,
+    	"ip": "",
+    	"username": "",
+    	"password": "",
+    	" NCHAN": ""
+    }
+}
