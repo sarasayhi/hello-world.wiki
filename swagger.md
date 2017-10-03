@@ -12,7 +12,7 @@ public class SwaggerConfig {
 
     private ApiInfo apiInfo() {
         return new ApiInfoBuilder().title("Cmss 接口说明")
-                .description("Cmss平台接口说明文档").contact(new Contact("TeamFour", "www.hikvision.com", "CMSS@hikvision.com"))
+                .description("Cmss平台接口说明文档").contact(new Contact("TeamFour", "www.demo.com", "CMSS@demo.com"))
                 .version("1.0").build();
     }
 }
