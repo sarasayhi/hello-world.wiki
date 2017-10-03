@@ -1,3 +1,7 @@
+http://www.cnblogs.com/cainiaomahua/p/6306991.html
+
+SSM框架整合（Spring+SpringMVC+MyBatis+Oracle）
+
 <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-enforcer-plugin -->
 <dependency>
     <groupId>org.apache.maven.plugins</groupId>
