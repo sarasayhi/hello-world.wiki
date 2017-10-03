@@ -40,3 +40,14 @@ http://blog.csdn.net/sanluo11/article/details/54599693
     	" NCHAN": ""
     }
 }
+
+---
+git 的使用方法
+命令行
+sourceTree
+gitGuI
+页面
+gitbook 生成电子书 技术文档
+发布个人博客，发布网站
+md语法，链接
+----
