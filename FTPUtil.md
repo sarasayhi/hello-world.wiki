@@ -147,7 +147,7 @@ public class FTPUtil {
 		try {
 			byte[] plate = DownloadImageTool.getBytes(picPlate, "GBK");
 			logger.info(plate.toString());//D:\ftpserver  /LocalUser/ftp/
-			FTPUtil.uploadFile("10.6.134.13", 21, "test", "hik12345+", "/base2018", "/20150101/999",new String("11111_998_浙AG7R65_20170512152654_02_11.jpg".getBytes("GBK"), "iso-8859-1"), plate);
+			FTPUtil.uploadFile("10.6.134.13", 21, "test", "12345+", "/base2018", "/20150101/999",new String("11111_998_浙AG7R65_20170512152654_02_11.jpg".getBytes("GBK"), "iso-8859-1"), plate);
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
