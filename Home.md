@@ -17,6 +17,7 @@ Excel VBA其实很简单，Excel Home；点评：结构清晰，行文有趣，�
 SPSS统计分析基础教程，张文彤；
 SPSS统计分析高级教程，张文彤；
 IBM SPSS数据分析与挖掘实战案例精粹，张文彤，钟云飞；
+http://www.pansoso.com/e/102160/
 -------------------------------------------------
 
 http://bbs.itheima.com/thread-388921-1-1.html
