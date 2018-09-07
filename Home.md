@@ -1,4 +1,8 @@
 数据分析：
+https://ask.hellobi.com/blog/qinlu/sitemap/
+https://blog.csdn.net/weixin_39722361/article/details/79212327
+http://www.woshipm.com/u/159343
+http://www.pansoso.com/e/102160/
 http://www.360doc.com/content/18/0211/22/9072443_729453157.shtml
 https://www.sohu.com/a/225617369_100106206
 http://www.woshipm.com/user-research/624552.html
