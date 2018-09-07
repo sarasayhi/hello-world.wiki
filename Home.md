@@ -1,3 +1,24 @@
+数据分析：
+http://www.360doc.com/content/18/0211/22/9072443_729453157.shtml
+https://www.sohu.com/a/225617369_100106206
+http://www.woshipm.com/user-research/624552.html
+https://blog.csdn.net/zzhhoubin/article/details/79727130
+http://www.woshipm.com/operate/377676.html
+https://www.cnblogs.com/asxinyu/p/Power_BI_Introduce.html
+https://baike.baidu.com/tashuo/browse/content?id=5f49614e0b397364eef48e3b&lemmaId=6577123&fromLemmaModule=pcRight
+http://www.sohu.com/a/218159394_99961855
+http://www.sohu.com/a/213353343_654419
+
+黄成明老师的《数据化管理》中的部分内容涉及如何用Excel建立业务运营工具。
+谁说菜鸟不会数据分析，张文霖；点评：数据分析入门不错的书，小蚊子老师的博客上也有蛮多干货的；
+Excel图表之道，刘万祥；点评：最早是从博客上了解到刘老师(博客为“刘万祥ExcelPro”)，那时才发现Excel也可以做出非常高大上的商务图；
+左手数据，右手图表，徐军泰；点评：该书主要讲动态图，也就是可以有交互操作的图表，参考此书做了一个半自动化的Excel监控模板
+Excel VBA其实很简单，Excel Home；点评：结构清晰，行文有趣，有编程基础的话，很容易读懂。
+SPSS统计分析基础教程，张文彤；
+SPSS统计分析高级教程，张文彤；
+IBM SPSS数据分析与挖掘实战案例精粹，张文彤，钟云飞；
+-------------------------------------------------
+
 http://bbs.itheima.com/thread-388921-1-1.html
 http://www.riaway.com/themeshow.php?tid=50$cid=1
 
